@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8A2387;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#E94057;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F27121;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      .text-title { font-family: 'Inter', sans-serif; font-size: 36px; font-weight: bold; fill: #ffffff; }
+      .text-sub { font-family: 'Inter', sans-serif; font-size: 18px; fill: #f0f0f0; }
+      .circle { animation: pulse 3s infinite alternate; }
+      @keyframes pulse { 0% { r: 10; opacity: 0.8; } 100% { r: 15; opacity: 1; } }
+      .line { stroke: #ffffff; stroke-width: 2; stroke-dasharray: 5,5; animation: dash 5s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -20; } }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="15" fill="url(#grad1)" />
+  <circle cx="100" cy="100" r="12" fill="#fff" class="circle" />
+  <circle cx="200" cy="50" r="10" fill="#fff" class="circle" style="animation-delay: 1s;" />
+  <circle cx="250" cy="150" r="14" fill="#fff" class="circle" style="animation-delay: 2s;" />
+  <line x1="100" y1="100" x2="200" y2="50" class="line" />
+  <line x1="100" y1="100" x2="250" y2="150" class="line" />
+  <line x1="200" y1="50" x2="250" y2="150" class="line" />
+  
+  <circle cx="700" cy="80" r="12" fill="#fff" class="circle" style="animation-delay: 0.5s;"/>
+  <circle cx="600" cy="130" r="15" fill="#fff" class="circle" style="animation-delay: 1.5s;"/>
+  <line x1="700" y1="80" x2="600" y2="130" class="line" />
+
+  <text x="400" y="90" text-anchor="middle" class="text-title">Awesome Code Visualization</text>
+  <text x="400" y="130" text-anchor="middle" class="text-sub">Curated tools for codebase architecture and insights</text>
+</svg>
