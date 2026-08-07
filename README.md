@@ -1,6 +1,6 @@
 # Awesome-Code-Visualization-Platform
 
-# Top Code Visualization Platform Tools Ecosystem
+## Top Code Visualization Platform Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Codebase Maps, Architecture Diagrams, Dependency Graphs, C4 Models & Software Structure Visualization*  
