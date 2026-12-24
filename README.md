@@ -60,6 +60,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[apposed/codezoom](https://github.com/apposed/codezoom)** | Multi-level software architecture visualizer (Python, Java, Rust). | [![Stars](https://img.shields.io/github/stars/apposed/codezoom?style=social&color=white)](https://github.com/apposed/codezoom/stargazers) |
 | **[kirito-chen/CodeMap](https://github.com/kirito-chen/CodeMap)** | Produces dependency graphs, call trees, and complexity heatmaps. | [![Stars](https://img.shields.io/github/stars/kirito-chen/CodeMap?style=social&color=white)](https://github.com/kirito-chen/CodeMap/stargazers) |
 | **[pmorch/c4viz](https://github.com/pmorch/c4viz)** | Open-source visualizer for Structurizr DSL / C4 models. | [![Stars](https://img.shields.io/github/stars/pmorch/c4viz?style=social&color=white)](https://github.com/pmorch/c4viz/stargazers) |
+| **[shauryamj07/gitgraph](https://github.com/shauryamj07/gitgraph)** | Interactive architecture diagrams & branch-diff visualizer for any GitHub repo, local folder, or git ref with React Flow, Dagre, live Mermaid v13, and Shiki source inspection. | [![Stars](https://img.shields.io/github/stars/shauryamj07/gitgraph?style=social&color=white)](https://github.com/shauryamj07/gitgraph/stargazers) |
 
 ### 🛠️ Additional Strong Open-Source Options
 
